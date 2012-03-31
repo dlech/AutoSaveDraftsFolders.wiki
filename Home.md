@@ -6,7 +6,7 @@ I got the idea from [here](http://forums.mozillazine.org/viewtopic.php?f=31&t=22
 * When writing (composing) a message, the auto save function diverts the draft to the folder selected in the settings above.
 
 ## Where to get it
-https://addons.mozilla.org/en-US/thunderbird/addon/auto-save-drafts-folder/
+https://addons.mozilla.org/en-US/thunderbird/addon/auto-save-drafts-folders/
 
 ## How to use it
 
